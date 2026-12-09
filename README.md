@@ -122,6 +122,14 @@ a reminder, and sends the right message through the official WhatsApp channel. W
 taps a button, the system identifies **which specific installment** that tap came from and
 returns the code for that invoice, not a generic one.
 
+![Daily send workflow in n8n](img/n8n-envio-diario.png)
+
+*Daily send, exported from n8n (data removed): reads the installments, picks who to remind, finds the CRM contact, sends the template.*
+
+![Reply handling workflow in n8n](img/n8n-respostas.png)
+
+*Reply handling, exported from n8n (data removed): reads the tapped button, logs payment notices, sends the replies one at a time.*
+
 ### 4. The path back
 
 Tapping "already paid" writes straight into the spreadsheet, with name, amount, due date and

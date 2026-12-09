@@ -119,6 +119,14 @@ e dispara a mensagem correta pelo WhatsApp oficial. Quando o aluno toca num bot�
 identifica **de qual parcela específica** aquele toque veio e devolve o código daquele boleto,
 não um genérico.
 
+![Workflow de envio diário no n8n](img/n8n-envio-diario.png)
+
+*Envio diário, exportado do n8n (dados removidos): lê as parcelas, escolhe quem avisar, acha o contato no CRM e envia o template.*
+
+![Workflow de respostas no n8n](img/n8n-respostas.png)
+
+*Respostas, exportado do n8n (dados removidos): lê o botão tocado, registra os avisos de pagamento e envia as respostas uma de cada vez.*
+
 ### 4. O caminho de volta
 
 Toque em "já paguei" grava automaticamente na planilha, com nome, valor, vencimento e data do
