@@ -163,7 +163,7 @@ a acompanhar.
 ## Medição
 
 O processo roda diariamente desde setembro e segue em operação. Prefiro registrar o que é
-verificável a apresentar uma taxa de conversão que dois meses de histórico não sustentam.
+verificável a apresentar uma taxa de conversão que o histórico ainda não sustenta.
 
 **O que está demonstrado:**
 
@@ -178,10 +178,8 @@ verificável a apresentar uma taxa de conversão que dois meses de histórico n�
 - **Acordos de renegociação absorvidos pelo mesmo processo**, inclusive parcelamentos fora do
   carnê original
 
-**O que fecha no próximo ciclo**, quando a conciliação completa do ano for carregada:
-percentual de parcelas pagas até o vencimento, tempo médio de atraso em dias, e número de
-cobranças manuais por mês. A linha de base desses três indicadores foi registrada antes do
-início, o que torna a comparação possível em vez de retroativa.
+A linha de base de pontualidade, atraso médio e cobranças manuais foi registrada antes do
+início, então a comparação poderá ser feita com dado real quando houver histórico suficiente.
 
 ---
 

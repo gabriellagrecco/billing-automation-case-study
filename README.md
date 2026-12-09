@@ -168,7 +168,7 @@ tracks.
 ## Measurement
 
 The process has run daily since September and remains in operation. I would rather record what
-is verifiable than present a conversion rate that two months of history cannot support.
+is verifiable than present a conversion rate the history cannot support yet.
 
 **What is demonstrated:**
 
@@ -183,10 +183,8 @@ is verifiable than present a conversion rate that two months of history cannot s
 - **Renegotiated agreements absorbed by the same process**, including payment plans outside the
   original booklet
 
-**What closes in the next cycle**, once the full year's reconciliation is loaded: percentage of
-installments paid by the due date, average delay in days, and number of manual chases per
-month. The baseline for all three was recorded before the start, which makes the comparison
-possible rather than retroactive.
+The baseline for punctuality, average delay and manual chases was recorded before the start, so
+the comparison can be made from real data when there is enough history.
 
 ---
 
